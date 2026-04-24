@@ -6,8 +6,7 @@ pkgdesc="port of thetis to Linux"
 arch=('x86_64' 'aarch64')
 url="https://github.com/boydsoftprez/NereusSDR"
 license=('GPLv3')
-depends=('qt6-base' 'qt6-multimedia')
-makedepends=('cmake' 'ninja' 'pkgconf' 'fftw')
+makedepends=('cmake' 'ninja' 'pkgconf' 'fftw' 'qt6-base' 'qt6-multimedia' 'qt6-shadertools')
 source=("${_pkgname}::git+https://github.com/boydsoftprez/NereusSDR"
 	"NereusSDR.desktop")
 sha256sums=('SKIP'
