@@ -1,0 +1,20 @@
+pkgbase = nereussdr-git
+	pkgdesc = port of thetis to Linux
+	pkgver = r1205.598f2cd
+	pkgrel = 1
+	url = https://github.com/boydsoftprez/NereusSDR
+	arch = x86_64
+	arch = aarch64
+	license = GPLv3
+	makedepends = cmake
+	makedepends = ninja
+	makedepends = pkgconf
+	makedepends = fftw
+	depends = qt6-base
+	depends = qt6-multimedia
+	source = nereussdr::git+https://github.com/boydsoftprez/NereusSDR
+	source = NereusSDR.desktop
+	sha256sums = SKIP
+	sha256sums = ba038c091781cd2a7c14219602cfd69a430857e973cfc0b4342a9c95c4841805
+
+pkgname = nereussdr-git
