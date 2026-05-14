@@ -1,12 +1,12 @@
 pkgname=nereussdr-git
 _pkgname=nereussdr
-pkgver=r1205.598f2cd
+pkgver=r2461.bbab84aa
 pkgrel=1
 pkgdesc="port of thetis to Linux"
 arch=('x86_64' 'aarch64')
 url="https://github.com/boydsoftprez/NereusSDR"
 license=('GPLv3')
-makedepends=('cmake' 'ninja' 'pkgconf' 'fftw' 'qt6-base' 'qt6-multimedia' 'qt6-shadertools')
+makedepends=('cmake' 'ninja' 'pkgconf' 'fftw' 'qt6-base' 'qt6-multimedia' 'qt6-shadertools' 'qt6-svg')
 source=("${_pkgname}::git+https://github.com/boydsoftprez/NereusSDR"
 	"NereusSDR.desktop")
 sha256sums=('SKIP'
